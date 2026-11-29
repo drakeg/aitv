@@ -6,7 +6,7 @@ The detailed acceptance criteria and maintenance backlog live in docs/backlog.md
 | --- | --- | --- | --- |
 | P0 | Keep CI, migrations, full test discovery, Docker startup, health checks, and local test environment clean | Continuous | Active |
 | P0 | Repository standards, governance docs, verified README badges, and validation automation | Maintenance | Merged #155 |
-| P0 | Select an explicit open-source license | Maintainer/legal decision | Blocked on choice |
+| P0 | Select an explicit open-source license | Maintenance | Merged #192 (MIT) |
 | P1 | Live TV accessibility flow audit | Sprint 120 | Merged #157 |
 | P1 | Live TV request/database efficiency audit | Sprint 121 | Merged #158 |
 | P1 | Operator EPG/source diagnostics | Sprint 122 | Merged #159 |
@@ -34,7 +34,8 @@ The detailed acceptance criteria and maintenance backlog live in docs/backlog.md
 | P0 | End-to-end guarded restore/disaster-recovery rehearsal in CI | Sprint 145 | Merged #187 |
 | P1 | Printable guest launch sheet with self-contained same-site QR codes | Sprint 146 | Merged #188 |
 | P1 | Branded copyable guest handoff message for welcome/Wi-Fi channels | Sprint 147 | Merged #189 |
-| P1 | Guest-first branded home welcome panel with primary Live TV CTA | Sprint 148 | Active |
+| P1 | Guest-first branded home welcome panel with primary Live TV CTA | Sprint 148 | Merged #190 |
+| P0 | Pilot release readiness and guest workflow regression audit | Sprint 149 | Planned |
 | P1 | Next legitimate EPG/source adapter if it meets provenance/trust contracts | Sprint 123 | Evaluated; no-go under current constraints |
 | P1 | Production-readiness hardening | Sprint 124 | Merged #161 |
 | P2 | Provider-supported account integrations | Future | Backlog |
