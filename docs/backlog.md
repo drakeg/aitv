@@ -28,19 +28,12 @@ Sprint 134 completed the non-outreach preparation:
 
 The next commercial-validation action is conducting qualified operator conversations using those materials. External outreach remains pending explicit authorization; that dependency does not block continuous reliability, security, accessibility, documentation, dependency, or defect work.
 
-### Sprint 148 — Guest-first branded home welcome panel
+### Sprint 149 — Pilot release readiness and guest workflow regression audit
 
-Make the anonymous hospitality experience immediately understandable after a guest follows a printed QR code or digital handoff link.
-
-Acceptance direction:
-- Give anonymous guests a prominent branded welcome panel at the top of Home.
-- Reuse the existing configured site name and optional welcome text; do not introduce duplicate branding state.
-- Make Live TV the primary guest action and provide a secondary in-page jump to movie/show discovery.
-- Keep the generic trust-focused fallback copy when no custom welcome message is configured.
-- Preserve guest-preview mode in the Live TV CTA so staff can inspect the exact anonymous experience without ending their session.
-- Keep signed-in account users on the existing personalized home layout rather than showing the guest hero.
-- Preserve HTML escaping for operator-configured welcome text.
-- Add regression coverage for default branding, configured branding, signed-in behavior, discovery anchor, and guest-preview navigation.
+- Verify anonymous Home, Live TV, staff preview/exit, and guest launch links as a connected workflow.
+- Check production Compose health and existing backup/restore CI evidence.
+- Reconcile license and release documentation with the adopted MIT license.
+- Add regression tests for any reproducible defects; do not publish a release without verified readiness.
 
 ## Next product priorities
 
@@ -64,7 +57,7 @@ These items are continuous rather than assigned to one fixed sprint:
 - Review live-source/provider classification whenever upstream URL patterns change.
 - Keep local development setup reproducible without committing secrets or local databases.
 - Prefer fixes for discovered cleanup/debt in the sprint where they are found when the change is safe and focused.
-- Select an explicit open-source license before publishing a license badge or claiming licensed reuse; this requires a maintainer/legal choice.
+- Maintain accurate MIT license metadata and preserve third-party notices.
 
 ## Deferred ideas
 
