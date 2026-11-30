@@ -129,6 +129,7 @@ These are the current near-term sprint targets. They are prioritized guidance ra
 
 | Sprint | Planned focus |
 | --- | --- |
+| 149 | Pilot release readiness and guest workflow regression audit. |
 
 ## Earlier development
 
