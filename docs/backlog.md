@@ -30,7 +30,7 @@ The next commercial-validation action is conducting qualified operator conversat
 
 ### Sprint 149 — Pilot release readiness and guest workflow regression audit
 
-- Verify anonymous Home, Live TV, staff preview/exit, and guest launch links as a connected workflow.
+- Exercise anonymous Home, Live TV, staff preview/exit, and guest launch links in one connected Django regression test; CI verification required.
 - Check production Compose health and existing backup/restore CI evidence.
 - Reconcile license and release documentation with the adopted MIT license.
 - Add regression tests for any reproducible defects; do not publish a release without verified readiness.
