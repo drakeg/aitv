@@ -36,7 +36,7 @@ The detailed historical sprint ledger and current numbered queue are maintained 
 - Sprint 146: merged — add self-contained printable guest launch materials with same-site QR codes.
 - Sprint 147: merged — add a branded ready-to-copy guest handoff message for welcome channels.
 - Sprint 148: merged — add a guest-first branded home welcome panel with prominent Live TV and discovery actions.
-- Sprint 149: planned — pilot release readiness and guest workflow regression audit.
+- Sprint 149: active — pilot release readiness and guest workflow regression audit.
 - MIT licensing adopted in PR #192.
 - Commercial validation is now prepared for operator interviews; external outreach and paid-pilot asks remain unperformed and require explicit authorization.
 - After Sprint 124, prioritize commercial pilot validation and defects/opportunities discovered from real testing rather than inventing another feature sprint.
