@@ -2,7 +2,7 @@ from datetime import timedelta
 from unittest.mock import patch
 
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import Client, TestCase
 from django.urls import reverse
 from django.utils import timezone
 
@@ -179,3 +179,39 @@ class StaffGuestPreviewTests(TestCase):
         self.assertContains(response, 'Guest preview:')
         self.assertNotContains(response, 'Add Favorite')
         self.assertNotContains(response, '★ Favorite')
+
+    @patch('core.views.fetch_popular_tv', return_value=[])
+    @patch('core.views.fetch_tv_on_the_air', return_value=[])
+    @patch('core.views.fetch_free_archive_movies', return_value=[])
+    @patch('core.views.fetch_trending_movies', return_value=[])
+    @patch('core.views.fetch_trending_tv', return_value=[])
+    @patch('core.views.fetch_live_tv_schedule', return_value=[])
+    def test_operator_handoff_and_preview_round_trip(self, *_mocks):
+        settings = SystemSettings.load()
+        settings.site_name = 'Harbor Guest TV'
+        settings.welcome_message = 'Enjoy your stay.'
+        settings.save()
+        self.client.force_login(self.staff)
+        dashboard = self.client.get(reverse('operator_dashboard'))
+        self.assertEqual(dashboard.status_code, 200)
+        guest = Client()
+        for key in ('operator_guest_home_url', 'operator_guest_live_tv_url'):
+            url = dashboard.context[key]
+            self.assertNotIn('guest_preview', url)
+            response = guest.get(url)
+            self.assertEqual(response.status_code, 200)
+            self.assertFalse(response.context['user'].is_authenticated)
+            self.assertContains(response, 'Harbor Guest TV')
+            self.assertNotContains(response, 'Guest preview:')
+            self.assertNotContains(response, 'My Watchlist')
+        preview = self.client.get(reverse('home'), {'guest_preview': '1'})
+        self.assertContains(preview, 'Enjoy your stay.')
+        self.assertContains(preview, 'href="/live-tv/?guest_preview=1"', html=False)
+        guide = self.client.get(reverse('live_tv_guide'), {'guest_preview': '1'})
+        self.assertEqual(guide.status_code, 200)
+        self.assertTrue(guide.context['guest_preview_mode'])
+        self.assertContains(guide, 'Exit guest preview')
+        returned = self.client.get(reverse('operator_dashboard'))
+        self.assertEqual(returned.status_code, 200)
+        self.assertEqual(returned.context['user'].pk, self.staff.pk)
+        self.assertNotContains(returned, 'Guest preview:')
