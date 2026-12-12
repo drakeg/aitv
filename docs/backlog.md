@@ -35,6 +35,14 @@ The next commercial-validation action is conducting qualified operator conversat
 - Reconcile license and release documentation with the adopted MIT license.
 - Add regression tests for any reproducible defects; do not publish a release without verified readiness.
 
+### Sprint 150 — Mobile guest usability
+
+- Prevent fixed-width search controls and empty states from overflowing narrow viewports.
+- Allow branded navigation and account controls to wrap; enlarge primary guest touch targets.
+- Switch Live TV rows to stacked layout before their minimum grid width exceeds the viewport.
+- Honor reduced-motion preferences for discovery cards.
+- Verify at 320, 375, 768 and desktop widths before declaring browser acceptance.
+
 ## Next product priorities
 
 With the planned Sprint 119–124 sequence complete, product work is now evidence-driven:
