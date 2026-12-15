@@ -6,6 +6,6 @@ idna==3.22
 qrcode==8.2
 requests==2.34.2
 sqlparse==0.6.1
-urllib3==2.8.0
+urllib3==2.8.1
 gunicorn==27.0.1
 whitenoise==6.12.0
