@@ -43,12 +43,12 @@ h4 { font-weight: 600; color: #ddd; margin-bottom: 8px; margin-left: 5px; }
 .browse-bar, .quick-add, .profile-panel { background: #1c1c1c; padding: 10px; border-radius: 6px; max-width: 1000px; }
 .profile-panel { margin: 12px auto; padding: 18px; }
 .profile-section { background: #171717; border: 1px solid #333; border-radius: 6px; padding: 14px; }
-.browse-bar input[type="search"] { min-width: 280px; flex: 1 1 320px; }
+.browse-bar input[type="search"] { min-width: 0; flex: 1 1 280px; max-width: 100%; }
 .browse-bar input, .browse-bar select, .quick-add input, .quick-add select { min-height: 32px; font-size: 0.8rem; }
 .genre-choice { display: inline-flex; align-items: center; gap: 5px; background: #292929; border: 1px solid #444; border-radius: 999px; padding: 5px 9px; font-size: 0.76rem; cursor: pointer; }
 .genre-choice input { min-height: 0 !important; margin: 0; }
 .genre-choice:has(input:checked) { border-color: #888; background: #3a3a3a; }
-.empty-state { background: #1e1e1e; border: 1px solid #333; border-radius: 8px; padding: 14px; min-width: 300px; }
+.empty-state { background: #1e1e1e; border: 1px solid #333; border-radius: 8px; padding: 14px; min-width: 0; max-width: 100%; }
 input, select { background-color: #333 !important; color: white !important; border: 1px solid #555 !important; }
 input::placeholder { color: #aaa; }
 .text-muted { color: #aaa !important; }
@@ -76,7 +76,7 @@ input::placeholder { color: #aaa; }
 .guide-episode { color: #cfcfcf !important; line-height: 1.25; }
 .guide-progress-wrap { display: grid; gap: .2rem; min-width: 8rem; }
 .guide-progress { width: 100%; height: .45rem; }
-@media (max-width: 760px) {
+@media (max-width: 820px) {
     .guide-row { grid-template-columns: 1fr; }
     .guide-program { border-left: 0; border-top: 1px solid #333; }
 }
@@ -177,4 +177,24 @@ input::placeholder { color: #aaa; }
 }
 .guest-welcome-actions {
     flex: 0 1 auto;
+}
+
+/* Small-screen guest navigation and discovery */
+.navbar-brand { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.navbar-actions { min-width: 0; max-width: 100%; }
+.navbar-actions > span { overflow-wrap: anywhere; min-width: 0; }
+.guest-welcome-panel > div { min-width: 0; overflow-wrap: anywhere; }
+.guest-welcome-actions .btn, .navbar-actions .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+@media (max-width: 576px) {
+    .navbar-actions { width: 100%; }
+    .guest-welcome-panel { padding: 1rem; gap: 1rem; }
+    .guest-welcome-actions { width: 100%; }
+    .guest-welcome-actions .btn { flex: 1 1 100%; font-size: .9rem; }
+    .browse-bar input[type="search"] { flex-basis: 100%; }
+    .browse-bar input, .browse-bar select, .browse-bar button { min-height: 44px; }
+    .browse-bar select { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .card { transition: none; }
+    .card:hover { transform: none; }
 }

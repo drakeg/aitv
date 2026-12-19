@@ -38,6 +38,7 @@ The detailed historical sprint ledger and current numbered queue are maintained 
 - Sprint 148: merged — add a guest-first branded home welcome panel with prominent Live TV and discovery actions.
 - Sprint 149: active — pilot release readiness and guest workflow regression audit.
 - MIT licensing adopted in PR #192.
+- Sprint 150: active — responsive guest navigation and mobile layout; browser acceptance pending.
 - Commercial validation is now prepared for operator interviews; external outreach and paid-pilot asks remain unperformed and require explicit authorization.
 - After Sprint 124, prioritize commercial pilot validation and defects/opportunities discovered from real testing rather than inventing another feature sprint.
 - Repository standards adoption is active maintenance work and does not renumber already planned product sprints.
