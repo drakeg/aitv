@@ -4,12 +4,23 @@ from django.db import models
 from .regions import REGION_CHOICES
 
 class SystemSettings(models.Model):
+    class BrandTheme(models.TextChoices):
+        CLASSIC = 'classic', 'Classic red'
+        COASTAL = 'coastal', 'Coastal blue'
+        WOODLAND = 'woodland', 'Woodland green'
+
     scheduler_type = models.CharField(max_length=10, default="cron")
     enable_notifications = models.BooleanField(default=True)
     site_name = models.CharField(
         max_length=80,
         default="aitv",
         help_text="Guest-facing site or property name.",
+    )
+    brand_theme = models.CharField(
+        max_length=12,
+        choices=BrandTheme.choices,
+        default=BrandTheme.CLASSIC,
+        help_text='Choose a preset accent palette for the guest and operator interface.',
     )
     welcome_message = models.CharField(
         max_length=240,
