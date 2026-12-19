@@ -37,8 +37,9 @@ The detailed acceptance criteria and maintenance backlog live in docs/backlog.md
 | P1 | Guest-first branded home welcome panel with primary Live TV CTA | Sprint 148 | Merged #190 |
 | P0 | Pilot release readiness and guest workflow regression audit | Sprint 149 | Regression merged #198 — pilot verification pending |
 | P1 | Mobile guest navigation, touch targets and layout | Sprint 150 | Merged #200 — browser verification pending |
-| P0 | Separate operator panel styling from discovery tiles | Sprint 151 | Active — browser verification pending |
-| P1 | Configurable white-label visual identity | Future | Planned |
+| P0 | Separate operator panel styling from discovery tiles | Sprint 151 | Merged #205 — browser verification pending |
+| P1 | Configurable guest accent palettes | Sprint 152 | Active |
+| P1 | Configurable logo and favicon | Future | Planned |
 | P1 | Next legitimate EPG/source adapter if it meets provenance/trust contracts | Sprint 123 | Evaluated; no-go under current constraints |
 | P1 | Production-readiness hardening | Sprint 124 | Merged #161 |
 | P2 | Provider-supported account integrations | Future | Backlog |
