@@ -35,6 +35,7 @@ The goal is fewer clicks to legitimate content. Direct network/service destinati
 - Operator-configurable default guest region for anonymous discovery and Live TV, with signed-in account preferences taking precedence
 - Operator-configurable guest-first navigation that can hide Login/Register prompts while preserving account features when enabled
 - Staff-only operator dashboard with guest configuration summary, sanitized EPG health, preview links, and direct settings/diagnostics access
+- Operator-selectable classic red, coastal blue, or woodland green accent palettes (existing deployments default to classic)
 - Operator warning when the guest default region is missing from the configured EPG refresh regions
 - Staff-only absolute guest home and Live TV launch URLs for Wi-Fi portals, welcome messages, QR setup, and guest tablets
 - Accessible one-click Copy controls for guest launch URLs with manual-copy fallback
