@@ -17,6 +17,7 @@ class OperatorBrandingTests(TestCase):
 
         self.assertContains(response, '<title>aitv</title>', html=True)
         self.assertContains(response, '🎬 aitv')
+        self.assertContains(response, 'data-brand-theme="classic"')
         self.assertContains(response, 'Welcome to aitv')
         self.assertContains(response, 'Guest entertainment guide')
         self.assertContains(response, 'See what is on Live TV')
@@ -84,3 +85,17 @@ class OperatorBrandingTests(TestCase):
         self.assertNotContains(response, '>Login<', html=False)
         self.assertNotContains(response, '>Register<', html=False)
         self.assertContains(response, '>Live TV<', html=False)
+
+    def test_saved_brand_palette_appears_on_guest_home_and_guide(self, *_mocks):
+        settings = SystemSettings.load()
+        settings.brand_theme = SystemSettings.BrandTheme.COASTAL
+        settings.save()
+
+        for route in ('home', 'live_tv_guide'):
+            with self.subTest(route=route):
+                self.assertContains(self.client.get(reverse(route)), 'data-brand-theme="coastal"')
+
+    def test_unrecognized_stored_theme_falls_back_to_classic(self, *_mocks):
+        settings = SystemSettings.load()
+        SystemSettings.objects.filter(pk=settings.pk).update(brand_theme='unknown')
+        self.assertContains(self.client.get(reverse('home')), 'data-brand-theme="classic"')
