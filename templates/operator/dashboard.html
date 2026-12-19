@@ -83,6 +83,8 @@
                 <dl class="row mb-3">
                     <dt class="col-sm-5">Site name</dt>
                     <dd class="col-sm-7">{{ operator_site_name }}</dd>
+                    <dt class="col-sm-5">Brand palette</dt>
+                    <dd class="col-sm-7">{{ site_brand_theme_label }}</dd>
                     <dt class="col-sm-5">Default region</dt>
                     <dd class="col-sm-7">{{ operator_default_region }}</dd>
                     <dt class="col-sm-5">Guest account prompts</dt>
@@ -100,6 +102,12 @@
                             <label class="form-label" for="{{ operator_settings_form.site_name.id_for_label }}">{{ operator_settings_form.site_name.label }}</label>
                             {{ operator_settings_form.site_name }}
                             {% for error in operator_settings_form.site_name.errors %}<div class="text-danger small">{{ error }}</div>{% endfor %}
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="{{ operator_settings_form.brand_theme.id_for_label }}">{{ operator_settings_form.brand_theme.label }}</label>
+                            {{ operator_settings_form.brand_theme }}
+                            <div class="form-text text-muted">Choose a preset accent palette; preview the guest home after saving.</div>
+                            {% for error in operator_settings_form.brand_theme.errors %}<div class="text-danger small">{{ error }}</div>{% endfor %}
                         </div>
                         <div class="mb-3">
                             <label class="form-label" for="{{ operator_settings_form.welcome_message.id_for_label }}">{{ operator_settings_form.welcome_message.label }}</label>

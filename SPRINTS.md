@@ -39,7 +39,8 @@ The detailed historical sprint ledger and current numbered queue are maintained 
 - Sprint 149: active — pilot release readiness and guest workflow regression audit.
 - MIT licensing adopted in PR #192.
 - Sprint 150: merged #200 — responsive guest navigation and mobile layout; browser acceptance pending.
-- Sprint 151: active — isolate operator panel layout from discovery tiles; browser acceptance pending.
+- Sprint 151: merged #205 — isolate operator panel layout from discovery tiles; browser acceptance pending.
+- Sprint 152: active — operator-configurable accent palettes; migration/CI and browser acceptance required.
 - Commercial validation is now prepared for operator interviews; external outreach and paid-pilot asks remain unperformed and require explicit authorization.
 - After Sprint 124, prioritize commercial pilot validation and defects/opportunities discovered from real testing rather than inventing another feature sprint.
 - Repository standards adoption is active maintenance work and does not renumber already planned product sprints.

@@ -115,6 +115,8 @@ This ledger is the durable project record for sprint-sized development. Git hist
 | 146 | #188 | Add printable operator guest-launch materials with self-contained same-site QR codes. |
 | 147 | #189 | Add a branded ready-to-copy guest handoff message for digital welcome channels. |
 | 148 | #190 | Add a guest-first branded home welcome panel with prominent Live TV and discovery actions. |
+| 150 | #200 | Responsive guest navigation and mobile layout; browser verification pending. |
+| 151 | #205 | Isolate operator panel styles from discovery tiles; browser verification pending. |
 | 93 | #121 | Show an Ends in X min countdown for the current Live TV airing. |
 | 89 | #115 | Fix Live TV Favorite-toggle redirect encoding so preserved search/category filters cannot crash the request. |
 
@@ -130,7 +132,7 @@ These are the current near-term sprint targets. They are prioritized guidance ra
 | Sprint | Planned focus |
 | --- | --- |
 | 149 | Pilot release readiness and guest workflow regression audit; connected regression merged in #198. |
-| 150 | Mobile guest usability and responsive layout. |
+| 152 | Configurable guest accent palettes: classic red, coastal blue, woodland green. |
 
 ## Earlier development
 

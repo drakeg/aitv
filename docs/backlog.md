@@ -48,7 +48,15 @@ The next commercial-validation action is conducting qualified operator conversat
 - Scope fixed-width entertainment tile styles to discovery cards only.
 - Make operator panels fill their available columns without hover scaling or title truncation.
 - Verify operator settings and guest launch controls on mobile and desktop; preserve existing discovery card appearance.
-- Queue configurable white-label visual identity after the layout correction.
+- Layout code merged #205; browser acceptance remains pending.
+
+### Sprint 152 — Configurable guest accent palettes
+
+- Staff with settings management permission can choose a fixed palette from the dashboard or admin.
+- Existing deployments retain the classic red palette after migration; unsupported values fall back to classic.
+- Apply alternate palettes to the navigation, primary actions, and welcome panel while preserving semantic status colors.
+- Verify anonymous Home, Live TV, operator save/preview, migration drift, and browser states.
+- Defer custom logos, favicon, and arbitrary colors to later work.
 
 ## Next product priorities
 
