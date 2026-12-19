@@ -43,6 +43,8 @@ class OperatorDashboardTests(TestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, 'Operator dashboard')
+        self.assertContains(response, 'class="card operator-panel ', count=4)
+        self.assertContains(response, 'css/styles.css?v=15')
         self.assertContains(response, '>aitv<', html=False)
         self.assertContains(response, '>US<', html=False)
         self.assertContains(response, '>Shown<', html=False)
