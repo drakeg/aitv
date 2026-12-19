@@ -43,6 +43,13 @@ The next commercial-validation action is conducting qualified operator conversat
 - Honor reduced-motion preferences for discovery cards.
 - Verify at 320, 375, 768 and desktop widths before declaring browser acceptance.
 
+### Sprint 151 — Operator panel layout correction
+
+- Scope fixed-width entertainment tile styles to discovery cards only.
+- Make operator panels fill their available columns without hover scaling or title truncation.
+- Verify operator settings and guest launch controls on mobile and desktop; preserve existing discovery card appearance.
+- Queue configurable white-label visual identity after the layout correction.
+
 ## Next product priorities
 
 With the planned Sprint 119–124 sequence complete, product work is now evidence-driven:
