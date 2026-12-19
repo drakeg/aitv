@@ -214,3 +214,43 @@ input::placeholder { color: #aaa; }
 .operator-panel .form-control, .operator-panel .form-select { min-width: 0; }
 .operator-panel textarea { background: #333; color: #fff; border-color: #555; }
 .operator-panel .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+
+/* Optional fixed brand palettes. Status and playback indicators retain their meaning. */
+body[data-brand-theme="coastal"] {
+    --brand-accent: #175c93;
+    --brand-hover: #124a78;
+    --brand-focus: 100, 180, 240;
+    --brand-panel: #13283a;
+    --brand-panel-border: #345c79;
+    --brand-nav: #122131;
+}
+body[data-brand-theme="woodland"] {
+    --brand-accent: #236646;
+    --brand-hover: #195239;
+    --brand-focus: 110, 205, 150;
+    --brand-panel: #172d24;
+    --brand-panel-border: #3c6651;
+    --brand-nav: #15271e;
+}
+body:is([data-brand-theme="coastal"], [data-brand-theme="woodland"]) .navbar {
+    background-color: var(--brand-nav) !important;
+}
+body:is([data-brand-theme="coastal"], [data-brand-theme="woodland"]) .btn-primary {
+    --bs-btn-bg: var(--brand-accent);
+    --bs-btn-border-color: var(--brand-accent);
+    --bs-btn-hover-bg: var(--brand-hover);
+    --bs-btn-hover-border-color: var(--brand-hover);
+    --bs-btn-active-bg: var(--brand-hover);
+    --bs-btn-active-border-color: var(--brand-hover);
+    --bs-btn-disabled-bg: var(--brand-accent);
+    --bs-btn-disabled-border-color: var(--brand-accent);
+    --bs-btn-focus-shadow-rgb: var(--brand-focus);
+    background-color: var(--bs-btn-bg);
+}
+body:is([data-brand-theme="coastal"], [data-brand-theme="woodland"]) .btn-primary:is(:hover, :focus-visible, :active, .active) {
+    background-color: var(--brand-hover);
+}
+body:is([data-brand-theme="coastal"], [data-brand-theme="woodland"]) .guest-welcome-panel {
+    background: var(--brand-panel);
+    border-color: var(--brand-panel-border);
+}
